@@ -1,0 +1,21 @@
+<svg width="260" height="64" viewBox="0 0 260 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="primusDocGrad" x1="14" y1="8" x2="48" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#238560" />
+      <stop offset="100%" stop-color="#0F3D2E" />
+    </linearGradient>
+  </defs>
+  <rect width="260" height="64" rx="12" fill="#FFFFFF" />
+  <circle cx="12" cy="20" r="2.1" fill="#1B6B4D" />
+  <circle cx="54" cy="20" r="2.1" fill="#1B6B4D" />
+  <path d="M12 20H14M48 20H54" stroke="#8EC5B0" stroke-width="1.4" stroke-linecap="round" />
+  <path d="M18 8H38L48 18V52C48 54.2 46.2 56 44 56H18C15.8 56 14 54.2 14 52V12C14 9.8 15.8 8 18 8Z" fill="#F3FAF7" stroke="url(#primusDocGrad)" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M38 8V18H48" fill="#E6F4EE" stroke="url(#primusDocGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M22 26H36" stroke="#8EC5B0" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M22 34H32" stroke="#8EC5B0" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M21 44C24 40 27 47 30 43C32.5 39.5 35 46 40 42" stroke="#145A41" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="47" cy="44" r="10" fill="#1B6B4D" stroke="#FFFFFF" stroke-width="2.5" />
+  <path d="M42.5 44.2L45.6 47.2L51.5 40.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="68" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A" letter-spacing="-0.5">Primus <tspan fill="#1B6B4D">Proof</tspan></text>
+  <text x="69" y="47" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#64748B" letter-spacing="1.6">CONTRACT SIGNATURE</text>
+</svg>

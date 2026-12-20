@@ -1,0 +1,6 @@
+{
+  "name": "Primus Contract Signature Proof",
+  "description": "Privacy-preserving contract signature verification powered by Primus zkTLS. Prove signed status, signer counts, completion timestamps, and document hashes without exposing contract text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
